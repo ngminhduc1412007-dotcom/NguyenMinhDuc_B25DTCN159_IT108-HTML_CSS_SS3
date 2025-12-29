@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form> 
+        <label type="name">Họ và tên:</label>
+        <input type="text" name="name">
+        <br><br>
+        <label type="date">Ngày sinh:</label>
+        <input type="date" name="date">
+        <br><br>
+        <label type="gender">Giới tính:</label>
+        <label><input type="radio" name="gender" value="male">Nam</label>
+        <label><input type="radio" name="gender" value="female">Nữ</label>
+        <br><br>
+        <label type="phone">Số điện thoại:</label>
+        <input type="tel" name="phone" pattern="[0-9]{4}-[0-9]{3}-[0-9]{3}">
+        <br><br>
+        <label type="email">Email:</label>
+        <input type="email" name="email">
+        <br><br>
+        <label type="nameCty">Tên công ty:</label>
+        <input type="text" name="nameCty">
+        <br><br>
+        <label type="roleINCty">Vai trò trong công ty:</label>
+        <select>
+            <option value="CEO">Giám đốc điều hành (CEO)</option>
+            <option value="manager">Quản lý</option>
+            <option value="employee">Nhân viên</option>
+            <option value="intern">Thực tập sinh</option>
+            <option value="consultant">Tư vấn viên</option>
+            <option value="hr">Nhân sự</option>
+            <option value="finance">Tài chính</option>
+        </select>
+        <br><br>
+        <label type="scale">Quy mô công ty:</label>
+        <select>
+            <option value="small">Doanh nghiệp nhỏ</option>
+            <option value="medium">Doanh nghiệp vừa</option>
+            <option value="large">Doanh nghiệp lớn</option>
+            <option value="enterprise">Doanh nghiệp tập đoàn</option>
+        </select>
+        <br><br>
+        <label type="job">Ngành nghề công ty:</label>
+        <input type="text" name="job">
+        <br><br>
+        <label type="experience">Kinh nghiệm lãnh đạo:</label>
+        <textarea name="experience" rows="2" cols="20"></textarea>
+        <br><br>
+        <label type="target">Mục tiêu khi tham gia câu lạc bộ:</label>
+        <textarea name="target" rows="2" cols="20"></textarea>
+        <br><br>
+        <label type="choice">Chương trình sự kiện mong muốn tham gia:</label>
+        <label><input type="checkbox" name="choice" id="terms">Networking</label>
+        <label><input type="checkbox" name="choice" id="terms">Workshops</label>
+        <label><input type="checkbox" name="choice" id="terms">Hội thảo</label>
+        <br><br>
+        <label type="choice">Đăng ký nhân bản tin:</label>
+        <label><input type="checkbox" name="choice" id="choice">Có</label>
+        <br><br>
+        <input type="submit" value="Đăng ký hội viên">
+    </form>
+</body>
+</html>

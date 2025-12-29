@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form>
+        <label type="name">Họ và tên:</label>
+        <input type="text" name="name">
+        <br><br>
+        <label type="date">Ngày sinh:</label>
+        <input type="date" name="date">
+        <br><br>
+        <label type="gender">Giới tính:</label>
+        <label><input type="radio" name="gender" value="male">Nam</label>
+        <label><input type="radio" name="gender" value="female">Nữ</label>
+        <br><br>
+        <label type="phone">Số điện thoại:</label>
+        <input type="tel" name="phone" pattern="[0-9]{4}-[0-9]{3}-[0-9]{3}">
+        <br><br>
+        <label type="email">Email:</label>
+        <input type="email" name="email">
+        <br><br>
+        <label type="address">Địa chỉ:</label>
+        <textarea name="address" rows="2" cols="20"></textarea>
+        <br><br>
+        <label type="roleINFalmily">Vai trò trong gia đình:</label>
+        <select>
+            <option value="father">Cha</option>
+            <option value="mother">Mẹ</option>
+            <option value="1st">Con cả</option>
+            <option value="2nd">Con thứ</option>
+            <option value="3rd">Con út</option>
+            <option value="grandfather">Ông</option>
+            <option value="grandmother">Bà</option>
+        </select>
+        <br><br>
+        <label type="hobby">Sở thích:</label>
+        <input type="text" name="hobby">
+        <br><br>
+        <label type="skill">Kỹ năng:</label>
+        <textarea name="skill" rows="2" cols="20"></textarea>
+        <br><br>
+        <label type="freeTime">Thời gian rảnh:</label>
+        <label><input type="checkbox" name="freeTime" id="terms">Sáng</label>
+        <label><input type="checkbox" name="freeTime" id="terms">Chiều</label>
+        <label><input type="checkbox" name="freeTime" id="terms">Tối</label>
+        <br><br>
+        <label type="note">Lý do tham gia nhóm:</label>
+        <textarea name="note" rows="2" cols="20"></textarea>
+        <br><br>
+        <label type="color">Màu yêu thích:</label>
+        <input type="color" name="color">
+        <br><br>
+        <label type="confirm">Đăng ký xác nhận bản tin:</label>
+        <label><input type="checkbox" name="confirm" id="confirm">Có</label>
+        <br><br>
+        <label type="notificial">Nhận thông báo qua email:</label>
+        <label><input type="radio" name="notification" id="notification">Email</label>
+        <label><input type="radio" name="notification" id="notification">SMS</label>
+        <br><br>
+        <input type="submit" value="Đăng ký thành viên">
+    </form>
+</body>
+</html>

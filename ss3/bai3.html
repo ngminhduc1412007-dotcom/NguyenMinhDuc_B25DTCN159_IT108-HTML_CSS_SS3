@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form>
+        <label type="name"></b>Họ và tên:</b></label>
+        <input type="text" name="name">
+        <br><br>
+        <label type="email"><b>Email:</b></label>
+        <input type="email" name="email">
+        <br><br>
+        <label type="date"><b>Ngày sinh:</b></label>
+        <input type="date" name="date">
+        <br><br>
+        <label type="gender"><b>Giới tính:</b></label>
+        <label><input type="radio" name="gender" value="male">Nam</label>
+        <label><input type="radio" name="gender" value="female">Nữ</label>
+        <br><br>
+        <label type="phone"><b>Số điện thoại:</b></b></label>
+        <input type="tel" pattern="[0-9]{4}-[0-9]{3}-[0-9]{3}" name="phone">
+        <br><br>
+        <label type="study"><b>Chuyên ngành:</b></label>
+        <input type="text" name="study">
+        <br><br>
+        <label type="number"><b>Năm nhập học:</b></label>
+        <input type="number" name="year">
+        <br><br>
+        <label type="number"><b>Điểm GPA:</b></label>
+        <input type="number" step="0.01" name="gpa">
+        <br><br>
+        <label type="address"><b>Địa chỉ:</b></label>
+        <textarea name="address" rows="2" cols="20"></textarea>
+        <br><br>
+        <label type="class"><b>Lớp học:</b></label>
+        <select>
+            <option value="1">Lớp 1</option>
+            <option value="2">Lớp 2</option>
+            <option value="3">Lớp 3</option>
+            <option value="4">Lớp 4</option>
+            <option value="5">Lớp 5</option>
+            <option value="6">Lớp 6</option>
+            <option value="7">Lớp 7</option>
+        </select>
+        <br><br>
+        <label type="date"><b>Ngày đăng ký học:</b></label>
+        <input type="datetime-local" name="datetime">
+        <br><br>
+        <input type="submit" value="Gửi thông tin"> 
+    </form>
+</body>
+</html>
